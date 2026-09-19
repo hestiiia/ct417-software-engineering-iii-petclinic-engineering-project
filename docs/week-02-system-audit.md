@@ -14,7 +14,7 @@
 
 ## Behavioural evidence
 - Relevant test: `VisitRestControllerTests#testGetAllVisitsSuccess()` &rarr; `src/test/java/org/springframework/samples/petclinic/rest/VisitRestControllerTests.java`
-- What this test supports: The test supports that an authenticated user with the `OWNER_ADMIN` role can send a `GET /api/visits/` request and receive a `200 OK` response containing a JSON collection of visits. It also verifies that the response contains the expected visit IDs and descriptions, including visit 2 (`"rabies shot"`) and visit 3 (`"neutered"`).
+- What this test supports: The test supports that an authenticated user with the `OWNER_ADMIN` role can send a `GET /api/visits` request and receive a `200 OK` response containing a JSON collection of visits. It also verifies that the response contains the expected visit IDs and descriptions, including visit 2 (`"rabies shot"`) and visit 3 (`"neutered"`).
 - What it does not establish: The test doesn't establish that the real `ClinicServiceImpl` or `VisitRepository` can retrieve visits from the database, because `clinicService.findAllVisits()` is mocked to return the predefined `visits` collection. It also only verifies the successful case and doesn't establish the behaviour when no visits are returned.
 
 ## Repository orientation
